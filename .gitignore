@@ -225,3 +225,5 @@ __marimo__/
 excel_data/
 *.xlsx
 error.log
+
+.github/modernize/
